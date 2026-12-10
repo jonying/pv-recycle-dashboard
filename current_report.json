@@ -1,125 +1,125 @@
 {
   "report_title": "报废光伏组件回收价值测算分析报告",
-  "generated_at": "2026-12-09 19:29:16",
-  "price_update_at": "2026-12-09 19:29:16",
+  "generated_at": "2026-12-10 08:36:42",
+  "price_update_at": "2026-12-10 08:36:42",
   "price_data": {
     "gold": {
       "metal": "gold",
       "label": "黄金",
       "instrument_id": "au2702",
-      "futures_price": 813.24,
+      "futures_price": 814.5,
       "futures_unit": "元/克",
-      "converted_price": 813.24,
+      "converted_price": 814.5,
       "scrap_discount": 0.95,
-      "scrap_price": 772.578,
+      "scrap_price": 773.775,
       "target_unit": "元/克",
       "high": 821.64,
-      "low": 811.26,
+      "low": 807.96,
       "pre_settlement": 810.58,
-      "diff": 2.66,
-      "diff_rate": 0.33,
-      "update_time": "2026-12-10 02:30:00",
+      "diff": 3.92,
+      "diff_rate": 0.48,
+      "update_time": "2026-12-10 15:00:00",
       "trading_day": "2026-12-10",
       "source": "上海有色网(SMM)期货",
-      "note": "SMM黄金期货813.24元/克 × 折扣0.95 = 回收价772.578元/克",
-      "buyback_price": 772.578,
-      "sell_price": 829.5,
-      "exchange_close": 813.24,
+      "note": "SMM黄金期货814.5元/克 × 折扣0.95 = 回收价773.775元/克",
+      "buyback_price": 773.775,
+      "sell_price": 830.79,
+      "exchange_close": 814.5,
       "unit": "元/克"
     },
     "silver": {
       "metal": "silver",
       "label": "白银",
       "instrument_id": "ag2702",
-      "futures_price": 11038,
+      "futures_price": 10847,
       "futures_unit": "元/kg",
-      "converted_price": 11.038,
+      "converted_price": 10.847,
       "scrap_discount": 0.95,
-      "scrap_price": 10.486,
+      "scrap_price": 10.305,
       "target_unit": "元/克",
       "high": 11200,
-      "low": 10783,
+      "low": 10692,
       "pre_settlement": 10758,
-      "diff": 280,
-      "diff_rate": 2.6,
-      "update_time": "2026-12-10 02:30:00",
+      "diff": 89,
+      "diff_rate": 0.83,
+      "update_time": "2026-12-10 15:00:00",
       "trading_day": "2026-12-10",
       "source": "上海有色网(SMM)期货",
-      "note": "SMM白银期货11038元/kg × 折扣0.95 = 回收价10.486元/克",
-      "buyback_price": 10.486,
-      "sell_price": 11.259,
-      "exchange_close": 11038,
+      "note": "SMM白银期货10847元/kg × 折扣0.95 = 回收价10.305元/克",
+      "buyback_price": 10.305,
+      "sell_price": 11.064,
+      "exchange_close": 10847,
       "unit": "元/克"
     },
     "copper": {
       "metal": "copper",
       "label": "铜",
       "instrument_id": "cu2701",
-      "futures_price": 94240,
+      "futures_price": 93950,
       "futures_unit": "元/吨",
-      "converted_price": 94.24,
+      "converted_price": 93.95,
       "scrap_discount": 0.8,
-      "scrap_price": 75.392,
+      "scrap_price": 75.16,
       "target_unit": "元/kg",
       "high": 94640,
-      "low": 93730,
+      "low": 92600,
       "pre_settlement": 93740,
-      "diff": 500,
-      "diff_rate": 0.53,
-      "update_time": "2026-12-10 01:00:00",
+      "diff": 210,
+      "diff_rate": 0.22,
+      "update_time": "2026-12-10 15:00:00",
       "trading_day": "2026-12-10",
       "source": "上海有色网(SMM)期货",
-      "note": "SMM铜期货94240元/吨 × 折扣0.8 = 回收价75.392元/kg",
-      "price_per_ton": 75392,
-      "price_per_kg": 75.392,
-      "new_price_per_ton": 94240,
+      "note": "SMM铜期货93950元/吨 × 折扣0.8 = 回收价75.16元/kg",
+      "price_per_ton": 75160,
+      "price_per_kg": 75.16,
+      "new_price_per_ton": 93950,
       "unit": "元/kg"
     },
     "aluminum": {
       "metal": "aluminum",
       "label": "铝",
       "instrument_id": "al2702",
-      "futures_price": 19985,
+      "futures_price": 19710,
       "futures_unit": "元/吨",
-      "converted_price": 19.985,
+      "converted_price": 19.71,
       "scrap_discount": 0.75,
-      "scrap_price": 14.989,
+      "scrap_price": 14.783,
       "target_unit": "元/kg",
       "high": 20085,
-      "low": 19845,
+      "low": 19570,
       "pre_settlement": 20040,
-      "diff": -55,
-      "diff_rate": -0.27,
-      "update_time": "2026-12-10 01:00:00",
+      "diff": -330,
+      "diff_rate": -1.65,
+      "update_time": "2026-12-10 15:00:00",
       "trading_day": "2026-12-10",
       "source": "上海有色网(SMM)期货",
-      "note": "SMM铝期货19985元/吨 × 折扣0.75 = 回收价14.989元/kg",
-      "price_per_ton": 14989,
-      "price_per_kg": 14.989,
-      "new_price_per_ton": 19985,
+      "note": "SMM铝期货19710元/吨 × 折扣0.75 = 回收价14.783元/kg",
+      "price_per_ton": 14782,
+      "price_per_kg": 14.783,
+      "new_price_per_ton": 19710,
       "unit": "元/kg"
     },
     "tin": {
       "metal": "tin",
       "label": "锡",
       "instrument_id": "sn2701",
-      "futures_price": 325400,
+      "futures_price": 320200,
       "futures_unit": "元/吨",
-      "converted_price": 325.4,
+      "converted_price": 320.2,
       "scrap_discount": 0.85,
-      "scrap_price": 276.59,
+      "scrap_price": 272.17,
       "target_unit": "元/kg",
       "high": 327400,
-      "low": 319240,
+      "low": 312310,
       "pre_settlement": 320420,
-      "diff": 4980,
-      "diff_rate": 1.55,
-      "update_time": "2026-12-10 01:00:00",
+      "diff": -220,
+      "diff_rate": -0.07,
+      "update_time": "2026-12-10 15:00:00",
       "trading_day": "2026-12-10",
       "source": "上海有色网(SMM)期货",
-      "note": "SMM锡期货325400元/吨 × 折扣0.85 = 回收价276.59元/kg",
-      "price_per_ton": 276590,
-      "price_per_kg": 276.59,
+      "note": "SMM锡期货320200元/吨 × 折扣0.85 = 回收价272.17元/kg",
+      "price_per_ton": 272170,
+      "price_per_kg": 272.17,
       "unit": "元/kg"
     }
   },
@@ -150,7 +150,7 @@
         "cell_type": "mono_perc"
       },
       "model_type": "单晶硅PERC组件",
-      "update_time": "2026-12-09 19:29:16",
+      "update_time": "2026-12-10 08:36:42",
       "price_sources": {
         "silicon": "行业参考",
         "silver": "上海有色网(SMM)期货",
@@ -182,10 +182,10 @@
           "mass_pct": 0.036,
           "recovery_rate": 0.9,
           "recoverable_g": 3.65,
-          "unit_price": 10.486,
+          "unit_price": 10.305,
           "price_unit_label": "元/克(SMM银回收价)",
           "price_source": "上海有色网(SMM)期货",
-          "value_yuan": 38.27,
+          "value_yuan": 37.61,
           "value_rank": 2
         },
         {
@@ -195,10 +195,10 @@
           "mass_pct": 10.0,
           "recovery_rate": 0.98,
           "recoverable_g": 1960.0,
-          "unit_price": 14.989,
+          "unit_price": 14.783,
           "price_unit_label": "元/kg",
           "price_source": "上海有色网(SMM)期货",
-          "value_yuan": 29.38,
+          "value_yuan": 28.97,
           "value_rank": 3
         },
         {
@@ -208,10 +208,10 @@
           "mass_pct": 1.25,
           "recovery_rate": 0.95,
           "recoverable_g": 237.5,
-          "unit_price": 75.392,
+          "unit_price": 75.16,
           "price_unit_label": "元/kg",
           "price_source": "上海有色网(SMM)期货",
-          "value_yuan": 17.91,
+          "value_yuan": 17.85,
           "value_rank": 4
         },
         {
@@ -267,35 +267,35 @@
           "value_rank": 8
         }
       ],
-      "total_raw_value": 188.29,
-      "total_recoverable_value": 168.71,
+      "total_raw_value": 187.09,
+      "total_recoverable_value": 167.58,
       "processing_cost": 41,
-      "net_recycle_value": 127.71,
-      "recycle_quote_per_watt": 0.2365,
+      "net_recycle_value": 126.58,
+      "recycle_quote_per_watt": 0.2344,
       "value_contribution": {
         "silicon": {
           "value": 76.5,
-          "pct_of_total": 45.3,
+          "pct_of_total": 45.6,
           "name": "硅片(电池片)"
         },
         "silver": {
-          "value": 38.27,
-          "pct_of_total": 22.7,
+          "value": 37.61,
+          "pct_of_total": 22.4,
           "name": "银(导电银浆)"
         },
         "aluminum": {
-          "value": 29.38,
-          "pct_of_total": 17.4,
+          "value": 28.97,
+          "pct_of_total": 17.3,
           "name": "铝边框"
         },
         "copper": {
-          "value": 17.91,
-          "pct_of_total": 10.6,
+          "value": 17.85,
+          "pct_of_total": 10.7,
           "name": "铜(焊带+接线盒)"
         },
         "glass": {
           "value": 6.65,
-          "pct_of_total": 3.9,
+          "pct_of_total": 4.0,
           "name": "钢化玻璃"
         }
       }
@@ -310,7 +310,7 @@
         "cell_type": "mono"
       },
       "model_type": "单晶硅组件(常规)",
-      "update_time": "2026-12-09 19:29:16",
+      "update_time": "2026-12-10 08:36:42",
       "price_sources": {
         "silicon": "行业参考",
         "silver": "上海有色网(SMM)期货",
@@ -342,10 +342,10 @@
           "mass_pct": 0.036,
           "recovery_rate": 0.9,
           "recoverable_g": 3.16,
-          "unit_price": 10.486,
+          "unit_price": 10.305,
           "price_unit_label": "元/克(SMM银回收价)",
           "price_source": "上海有色网(SMM)期货",
-          "value_yuan": 33.14,
+          "value_yuan": 32.56,
           "value_rank": 2
         },
         {
@@ -355,10 +355,10 @@
           "mass_pct": 10.0,
           "recovery_rate": 0.98,
           "recoverable_g": 1960.0,
-          "unit_price": 14.989,
+          "unit_price": 14.783,
           "price_unit_label": "元/kg",
           "price_source": "上海有色网(SMM)期货",
-          "value_yuan": 29.38,
+          "value_yuan": 28.97,
           "value_rank": 3
         },
         {
@@ -368,10 +368,10 @@
           "mass_pct": 1.25,
           "recovery_rate": 0.95,
           "recoverable_g": 237.5,
-          "unit_price": 75.392,
+          "unit_price": 75.16,
           "price_unit_label": "元/kg",
           "price_source": "上海有色网(SMM)期货",
-          "value_yuan": 17.91,
+          "value_yuan": 17.85,
           "value_rank": 4
         },
         {
@@ -427,30 +427,30 @@
           "value_rank": 8
         }
       ],
-      "total_raw_value": 182.63,
-      "total_recoverable_value": 163.58,
+      "total_raw_value": 181.53,
+      "total_recoverable_value": 162.53,
       "processing_cost": 41,
-      "net_recycle_value": 122.58,
-      "recycle_quote_per_watt": 0.227,
+      "net_recycle_value": 121.53,
+      "recycle_quote_per_watt": 0.2251,
       "value_contribution": {
         "silicon": {
           "value": 76.5,
-          "pct_of_total": 46.8,
+          "pct_of_total": 47.1,
           "name": "硅片(电池片)"
         },
         "silver": {
-          "value": 33.14,
-          "pct_of_total": 20.3,
+          "value": 32.56,
+          "pct_of_total": 20.0,
           "name": "银(导电银浆)"
         },
         "aluminum": {
-          "value": 29.38,
-          "pct_of_total": 18.0,
+          "value": 28.97,
+          "pct_of_total": 17.8,
           "name": "铝边框"
         },
         "copper": {
-          "value": 17.91,
-          "pct_of_total": 10.9,
+          "value": 17.85,
+          "pct_of_total": 11.0,
           "name": "铜(焊带+接线盒)"
         },
         "glass": {
@@ -470,7 +470,7 @@
         "cell_type": "poly"
       },
       "model_type": "多晶硅组件",
-      "update_time": "2026-12-09 19:29:16",
+      "update_time": "2026-12-10 08:36:42",
       "price_sources": {
         "silicon": "行业参考",
         "aluminum": "上海有色网(SMM)期货",
@@ -502,10 +502,10 @@
           "mass_pct": 10.0,
           "recovery_rate": 0.98,
           "recoverable_g": 1960.0,
-          "unit_price": 14.989,
+          "unit_price": 14.783,
           "price_unit_label": "元/kg",
           "price_source": "上海有色网(SMM)期货",
-          "value_yuan": 29.38,
+          "value_yuan": 28.97,
           "value_rank": 2
         },
         {
@@ -515,10 +515,10 @@
           "mass_pct": 0.03,
           "recovery_rate": 0.9,
           "recoverable_g": 2.67,
-          "unit_price": 10.486,
+          "unit_price": 10.305,
           "price_unit_label": "元/克(SMM银回收价)",
           "price_source": "上海有色网(SMM)期货",
-          "value_yuan": 28.0,
+          "value_yuan": 27.51,
           "value_rank": 3
         },
         {
@@ -528,10 +528,10 @@
           "mass_pct": 1.25,
           "recovery_rate": 0.95,
           "recoverable_g": 237.5,
-          "unit_price": 75.392,
+          "unit_price": 75.16,
           "price_unit_label": "元/kg",
           "price_source": "上海有色网(SMM)期货",
-          "value_yuan": 17.91,
+          "value_yuan": 17.85,
           "value_rank": 4
         },
         {
@@ -587,29 +587,29 @@
           "value_rank": 8
         }
       ],
-      "total_raw_value": 176.97,
-      "total_recoverable_value": 158.44,
+      "total_raw_value": 175.96,
+      "total_recoverable_value": 157.48,
       "processing_cost": 41,
-      "net_recycle_value": 117.44,
-      "recycle_quote_per_watt": 0.2175,
+      "net_recycle_value": 116.48,
+      "recycle_quote_per_watt": 0.2157,
       "value_contribution": {
         "silicon": {
           "value": 76.5,
-          "pct_of_total": 48.3,
+          "pct_of_total": 48.6,
           "name": "硅片(电池片)"
         },
         "aluminum": {
-          "value": 29.38,
-          "pct_of_total": 18.5,
+          "value": 28.97,
+          "pct_of_total": 18.4,
           "name": "铝边框"
         },
         "silver": {
-          "value": 28.0,
-          "pct_of_total": 17.7,
+          "value": 27.51,
+          "pct_of_total": 17.5,
           "name": "银(导电银浆)"
         },
         "copper": {
-          "value": 17.91,
+          "value": 17.85,
           "pct_of_total": 11.3,
           "name": "铜(焊带+接线盒)"
         },
