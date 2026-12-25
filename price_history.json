@@ -1,26 +1,5 @@
 [
   {
-    "time": "2026-09-04 01:26:34",
-    "gold_per_gram": 921.158,
-    "silver_per_gram": 15.499,
-    "copper_per_kg": 87.504,
-    "aluminum_per_kg": 18.281,
-    "tin_per_kg": 356.048,
-    "gold_futures": 969.64,
-    "silver_futures": 16315,
-    "copper_futures": 109380,
-    "aluminum_futures": 24375,
-    "tin_futures": 418880,
-    "gold_diff_rate": 1.85,
-    "silver_diff_rate": 2.22,
-    "copper_diff_rate": 0.77,
-    "aluminum_diff_rate": 0.41,
-    "tin_diff_rate": 0.86,
-    "mono_perc_net_value": 155.33,
-    "mono_net_value": 147.74,
-    "poly_net_value": 140.14
-  },
-  {
     "time": "2026-09-04 06:34:07",
     "gold_per_gram": 918.65,
     "silver_per_gram": 15.439,
@@ -10498,5 +10477,26 @@
     "mono_perc_net_value": 121.93,
     "mono_net_value": 117.2,
     "poly_net_value": 112.46
+  },
+  {
+    "time": "2026-12-25 02:48:12",
+    "gold_per_gram": 743.698,
+    "silver_per_gram": 9.543,
+    "copper_per_kg": 73.632,
+    "aluminum_per_kg": 13.658,
+    "tin_per_kg": 268.515,
+    "gold_futures": 782.84,
+    "silver_futures": 10045,
+    "copper_futures": 92040,
+    "aluminum_futures": 18210,
+    "tin_futures": 315900,
+    "gold_diff_rate": 0.3,
+    "silver_diff_rate": 1.15,
+    "copper_diff_rate": 0.77,
+    "aluminum_diff_rate": -2.46,
+    "tin_diff_rate": -0.91,
+    "mono_perc_net_value": 121.24,
+    "mono_net_value": 116.57,
+    "poly_net_value": 111.89
   }
 ]
